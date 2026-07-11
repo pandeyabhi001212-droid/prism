@@ -3,7 +3,7 @@
 A modern, responsive, and feature-rich calculator web application built using HTML5, CSS3, and Vanilla JavaScript. Prism provides a smooth calculation experience with an elegant user interface, advanced functionality, and responsive design.
 
 ## Live Demo
-https://prism-two-sooty.vercel.app/
+
 
 ## Features
 
